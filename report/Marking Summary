@@ -1,0 +1,44 @@
+
+CMPT 275:
+Laboratory 5
+
+                      Big Integers
+
+Input Validation
+
+    A Valid BigInt                          __________ /1
+
+    Correct BigInt Length                   __________ /1
+
+    Check Non-Numeric Inputs                __________ /1
+
+    Check Length Constraint                 __________ /1
+
+
+Integer Arithmetic
+
+    Basic Addition (No Carry)               __________ /2
+
+    Advanced Addition (Carry)               __________ /2
+
+
+Output Formatting
+
+    BigInt Digits (no formatting)           __________ /1
+
+    Digit Grouping                          __________ /1
+
+    Leading Zeros                           __________ /1
+
+
+Lab Questions (answers.txt)                 __________ /4
+  
+
+Documentation                               __________ /1
+ 
+____________________________________________________________
+
+
+
+
+TOTAL                                       __________ /16
